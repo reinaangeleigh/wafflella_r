@@ -1,0 +1,40 @@
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"DM Sans",sans-serif;background:#fff8e7;color:#5c3620;line-height:1.5}
+h1,h2,h3{font-family:Fraunces,serif;line-height:1.15}
+em{color:#a64526}
+header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding:16px 6%;background:#fae7b4}
+a{color:inherit;text-decoration:none}
+.logo{font-weight:700;letter-spacing:2px}
+nav{display:flex;gap:22px}
+nav a:hover{color:#a64526}
+main{max-width:1100px;margin:auto;padding:24px}
+.intro,.center{text-align:center}
+.intro h1{font-size:clamp(2rem,5vw,3.2rem);margin-bottom:0}
+
+/* Change 997/372 if your Animate stage is a different size */
+.animated-banner iframe{display:block;width:100%;aspect-ratio:997/372;border:0}
+
+.features,.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin:28px 0}
+.features article,.card,aside{background:#fff;border:2px solid #f3dc9d;border-radius:16px;padding:18px}
+.card{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px}
+.card img{width:100%;max-width:240px;height:auto}
+.card h3,.card p{margin:0}
+.card p{flex:1}
+.btn{display:inline-block;background:#a64526;color:#fff;border:0;border-radius:99px;padding:12px 26px;font:700 1rem "DM Sans",sans-serif;cursor:pointer}
+.btn:hover{background:#853419}
+
+.shop{display:grid;grid-template-columns:2fr 1fr;gap:24px;align-items:start}
+.grid{grid-template-columns:repeat(2,1fr)}
+aside{margin-top:20px}
+#items{list-style:none;padding:0}
+#items li{display:flex;justify-content:space-between;align-items:center;border-bottom:1px dashed #e3c579;padding:8px 0}
+#items button{width:28px;height:28px;border-radius:50%;border:1px solid #a64526;background:#fff;color:#a64526;cursor:pointer}
+.total{font-size:1.2rem}
+form{display:grid;gap:10px}
+input,textarea{width:100%;padding:8px;border:1px solid #d9bd73;border-radius:8px;font:inherit}
+#message{margin:0;font-weight:700;color:#a64526}
+footer{text-align:center;padding:24px;background:#5c3620;color:#fff8e7;margin-top:32px}
+
+@media (max-width:760px){.shop{grid-template-columns:1fr}}
+@media (max-width:480px){.grid{grid-template-columns:1fr}}
